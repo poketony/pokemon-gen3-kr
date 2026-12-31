@@ -24,6 +24,11 @@
 
 <!-- notes:firered-leafgreen -->
 
+<!-- firered-leafgreen:gen3-6725e02e6912 -->
+### [2026.12.31](https://github.com/poketony/pokemon-gen3-kr/releases/tag/gen3-6725e02e6912)
+
+- 전당등록 포켓몬 정보창에서 ID 번호 앞에 슬래시를 추가하고, 트레이너 정보창의 이름을 ID 번호와 같은 열에 맞췄습니다.
+
 <!-- firered-leafgreen:gen3-b603f6185265 -->
 ### [2026.12.31](https://github.com/poketony/pokemon-gen3-kr/releases/tag/gen3-b603f6185265)
 
