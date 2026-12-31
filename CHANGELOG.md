@@ -24,6 +24,11 @@
 
 <!-- notes:firered-leafgreen -->
 
+<!-- firered-leafgreen:gen3-b603f6185265 -->
+### [2026.12.31](https://github.com/poketony/pokemon-gen3-kr/releases/tag/gen3-b603f6185265)
+
+- 게임 내 대사와 기술 설명의 오타 몇 가지를 수정했습니다.
+
 <!-- firered-leafgreen:gen3-856f4b950fa1 -->
 ### [2026.12.31](https://github.com/poketony/pokemon-gen3-kr/releases/tag/gen3-856f4b950fa1)
 
